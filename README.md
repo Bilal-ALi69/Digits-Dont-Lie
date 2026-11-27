@@ -2,6 +2,22 @@
 
 A Researchathon project combining statistical analysis (Benford's Law), credit card validation (Luhn + network detection), OCR document ingestion, financial arithmetic verification, and AI-powered classification into a full-stack fraud detection application.
 
+## Why I Built It
+
+Built for a Researchathon: fraudulent documents and fabricated financial data often look plausible to a human reviewer, but they rarely survive statistical and arithmetic scrutiny. Digits Dont Lie puts those checks (Benford's Law, Luhn, document arithmetic) behind one upload box so anyone can sanity-check a file in seconds.
+
+## Screenshots
+
+> _Screenshots coming soon._
+
+| Upload / analysis | Results & risk score |
+|---|---|
+| ![Upload screen](docs/screenshots/upload.png) | ![Results screen](docs/screenshots/results.png) |
+
+## Project Status
+
+**Working prototype.** Backend test suite passes and the frontend builds; still evolving as a research project.
+
 ## What It Does
 
 | Capability | Engine | Description |
@@ -41,7 +57,7 @@ Digits_Dont_Lie/
 │   │   ├── models.py            ← Pydantic models & enums
 │   │   ├── orchestrator.py      ← unified analysis router
 │   │   └── ...
-│   └── tests/                   ← 565 passing tests
+│   └── tests/                   ← 550+ passing tests
 └── Frontend/
     ├── app/                     ← Next.js App Router
     │   └── api/                 ← Server-side proxy routes (hold BACKEND_API_KEY)
@@ -282,7 +298,7 @@ Two sections are worth reading before changing anything substantial:
 
 ```bash
 cd Backend
-pytest tests/ -v            # full suite (565 tests)
+pytest tests/ -v            # full suite (550+ tests)
 pytest tests/test_benford.py # Benford-specific tests
 pytest -x                   # stop on first failure
 ```
@@ -299,4 +315,4 @@ pytest -x                   # stop on first failure
 
 ## License
 
-Researchathon project — for educational and research purposes.
+Released under the [MIT License](LICENSE). Originally built as a Researchathon project.
